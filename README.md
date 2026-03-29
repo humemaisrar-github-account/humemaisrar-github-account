@@ -1,53 +1,53 @@
 <h1 align="center">Hi 👋, I'm Humema Israr</h1>
 <h3 align="center">
-✨ Frontend Developer | Python & Agentic AI Learner ✨
+Agentic AI Developer | Full‑Stack Web Engineer
 </h3>
 
 <p align="center">
-I enjoy transforming <b>creative ideas</b> into <b>practical, interactive applications</b> 🚀 <br/>
-Focused on clean code, modern technologies, and continuous learning.
+I enjoy turning <b>creative ideas</b> into <b>practical, interactive applications</b> 🚀  
+Focused on clean code, modern tooling, and continuous learning.
 </p>
 
-<img align="right" alt="Coding Girl" width="360"
+<img align="right" alt="Profile Art" width="360"
 src="https://img.pikbest.com/png-images/20241221/hijab-muslimah-vector-with-manga-style_11284652.png!sw800"/>
 
 ---
 
 ## 🌸 About Me
 
-I am **Humema Israr**, a dedicated and motivated developer with a strong passion for building meaningful digital solutions.  
-My primary focus is on **Forntend Web Development**, while actively expanding my expertise in **Python** and **Agentic AI**.
+I am **Humema Israr**, a passionate and detail‑oriented developer building modern, user‑focused web applications.  
+My core focus is **Frontend Web Development**, with growing expertise in **Python**, **FastAPI**, and **Agentic AI**.
 
-I believe in **learning through hands-on projects**, continuous improvement, and writing clean, maintainable code.  
-My long-term goal is to become a **skilled software developer** and contribute to impactful, real-world technologies.
+I believe in **learning by building**, continuous improvement, and writing clean, maintainable code.  
+My long‑term goal is to become a versatile **full‑stack software engineer** and contribute to impactful, real‑world products.
 
 ---
 
-## 📚 Currently Learning
-- 🧠 **Spec-Driven Development**
-- 🤖 **Agentic AI** (Agents, Context, Tools, Guardrails)
-- 🌐 **Modern Full-Stack Development Practices**
+## 📚 Currently Focused On
+- 🧠 **Specification‑Driven Development** (clear contracts, fewer surprises)  
+- 🤖 **Agentic AI** (Agents, Context, Tools, Guardrails, Agent SDKs)  
+- 🌐 **Modern Full‑Stack Practices** (Next.js, React, FastAPI, REST/JSON APIs)
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,fastapi,react" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,ts,react,nextjs,fastapi,git,github,openai" />
 </p>
 
-- 🐍 Python  
-- 🤖 OpenAI SDK  
-- ✍️ Prompt Engineering  
-- 🧩 Context Management  
-- 🌐 HTML, CSS, JavaScript , Typscript , Next.js 
-- 🗄️ REST APIs  
+- 🐍 Python & FastAPI  
+- 🤖 OpenAI SDK / Agent ecosystems  
+- ✍️ Prompt Engineering & Agent design  
+- 🧩 Context and state management for AI workflows  
+- 🌐 HTML, CSS, JavaScript, TypeScript, Next.js, React  
+- 🗄️ REST APIs, JSON, and modern backend patterns  
 
 ---
 
 ## 💬 Ask Me About
-- Full-Stack Web Development  
-- Python Programming  
-- Agentic AI & OpenAI SDK  
+- Full‑Stack Web Development (React, Next.js, FastAPI)  
+- Python Programming & backend services  
+- Agentic AI, OpenAI SDK, and building AI‑driven apps  
 
 ---
 
@@ -64,18 +64,14 @@ My long-term goal is to become a **skilled software developer** and contribute t
   </a>
   <a href="https://www.linkedin.com/in/humema-israr-b184342b5/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg"
-      width="45" height="35" />
+      width="45" height="35"/>
   </a>
 </p>
 
 ---
 
 <p align="center">
-✨ Thank you for visiting my profile! <br/>
+✨ Thank you for visiting my profile!  
 Feel free to explore my repositories and follow my learning journey 🌱💻
 </p>
-
-
-
-
 
