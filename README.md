@@ -32,7 +32,7 @@ My long‑term goal is to become a versatile **full‑stack software engineer** 
 
 ## 🛠️ Tech Stack & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,ts,nextjs,fastapi,,github,openai" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,ts,nextjs,fastapi,github,openai" />
 </p>
 
 - 🐍 Python & FastAPI  
