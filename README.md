@@ -32,14 +32,14 @@ My long‑term goal is to become a versatile **full‑stack software engineer** 
 
 ## 🛠️ Tech Stack & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,ts,react,nextjs,fastapi,git,github,openai" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,ts,nextjs,fastapi,,github,openai" />
 </p>
 
 - 🐍 Python & FastAPI  
 - 🤖 OpenAI SDK / Agent ecosystems  
 - ✍️ Prompt Engineering & Agent design  
 - 🧩 Context and state management for AI workflows  
-- 🌐 HTML, CSS, JavaScript, TypeScript, Next.js, React  
+- 🌐 HTML, CSS ,TypeScript, Next.js 
 - 🗄️ REST APIs, JSON, and modern backend patterns  
 
 ---
