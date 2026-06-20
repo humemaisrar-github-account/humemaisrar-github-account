@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Humema Israr</h1>
 <h3 align="center">
-Agentic AI Developer | Full‑Stack Web Engineer
+Agentic AI Developer | Web Developer
 </h3>
 
 <p align="center">
