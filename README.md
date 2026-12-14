@@ -119,8 +119,8 @@ const humema = {
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=humemaisrar-github-account&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=ec4899&text_color=e6edf3&ring_color=a855f7" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=humemaisrar-github-account&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=e6edf3" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=humemaisrar-github-account&show_icons=true&hide_border=true&hide_rank=true&custom_title=GitHub%20Stats&card_width=420&bg_color=0d1117&title_color=c084fc&icon_color=ec4899&text_color=e6edf3&ring_color=a855f7" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=humemaisrar-github-account&layout=compact&langs_count=8&hide=powershell&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=e6edf3" alt="Top languages"/>
 </p>
 
 <p align="center">
