@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Thanks for visiting — Humema Israr, Agentic AI and Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E0B2E"/>
+      <stop offset="0.5" stop-color="#140A26"/>
+      <stop offset="1" stop-color="#0B0614"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F9A8D4"/>
+      <stop offset="0.45" stop-color="#E879F9"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EC4899" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#C026D3"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EC4899" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E879F9"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F1433"/>
+      <stop offset="1" stop-color="#150D24"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EC4899" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#A855F7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="orbPink" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#EC4899" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#A855F7" stroke-opacity="0.07"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#A855F7" flood-opacity="0.3"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="300" rx="24"/></clipPath>
+    <style>
+      .sans{font-family:'Segoe UI','Inter',Helvetica,Arial,sans-serif}
+      .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+      .w1{animation:drift 9s ease-in-out infinite}
+      .w2{animation:drift 13s ease-in-out infinite reverse}
+      @keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(-70px)}}
+      .tw{animation:tw 3s ease-in-out infinite}
+      .tw2{animation:tw 4s ease-in-out infinite 1s}
+      @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+      .pulse{animation:pulse 7s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:.65}50%{opacity:1}}
+      .float{animation:float 6s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .heart{transform-origin:0 0;animation:beat 1.6s ease-in-out infinite}
+      @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle class="pulse" cx="140" cy="0" r="240" fill="url(#orbPink)"/>
+    <circle class="pulse" cx="1060" cy="300" r="260" fill="url(#orbViolet)" style="animation-delay:-3s"/>
+
+    <!-- top glowing line with travelling light -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#topline)"/>
+    <circle r="3.5" cy="1" fill="#F5D0FE" filter="url(#glow)">
+      <animate attributeName="cx" values="80;1120;80" dur="8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- stars -->
+    <g fill="#F5D0FE">
+      <circle class="tw" cx="600" cy="40" r="1.4"/>
+      <circle class="tw2" cx="40" cy="190" r="1.3"/>
+      <circle class="tw" cx="660" cy="250" r="1.2"/>
+      <circle class="tw2" cx="1170" cy="30" r="1.5"/>
+      <circle class="tw" cx="420" cy="30" r="1.1"/>
+    </g>
+    <g class="tw2" transform="translate(560 70)" fill="#F0ABFC"><path d="M0-8 L1.8 -1.8 L8 0 L1.8 1.8 L0 8 L-1.8 1.8 L-8 0 L-1.8 -1.8Z"/></g>
+
+    <!-- waves -->
+    <path class="w1" d="M-120 250 C 80 215, 300 285, 520 250 S 920 215, 1120 250 S 1320 285, 1420 250" fill="none" stroke="url(#wave)" stroke-width="2"/>
+    <path class="w2" d="M-120 268 C 150 240, 380 296, 640 268 S 1040 240, 1340 268" fill="none" stroke="url(#wave)" stroke-width="1.4" stroke-opacity="0.6"/>
+
+    <!-- ============ LEFT ============ -->
+    <text x="64" y="62" class="mono" font-size="15"><tspan fill="#EC4899">humema</tspan><tspan fill="#A78BFA">@github</tspan><tspan fill="#E9D5FF"> ~ $ </tspan><tspan fill="#86EFAC">echo</tspan><tspan fill="#E9D5FF"> "goodbye"</tspan><tspan class="cursor" fill="#EC4899"> ▍</tspan></text>
+
+    <text x="62" y="122" class="sans" font-size="50" font-weight="800" fill="url(#txt)" filter="url(#glow)" letter-spacing="-1">Thanks for visiting!</text>
+    <text x="64" y="156" class="sans" font-size="18" fill="#E9D5FF">Let's turn ideas into real products, together.</text>
+
+    <!-- contact chips -->
+    <g class="mono" font-size="12.5" font-weight="600">
+      <g transform="translate(64 182)">
+        <rect width="222" height="32" rx="9" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.7"/>
+        <circle cx="16" cy="16" r="4" fill="#C084FC"/>
+        <text x="28" y="21" fill="#E9D5FF">humemaportfolio.vercel.app</text>
+      </g>
+      <g transform="translate(296 182)">
+        <rect width="132" height="32" rx="9" fill="#0A66C2" fill-opacity="0.2" stroke="#0A66C2" stroke-opacity="0.9"/>
+        <text x="14" y="21" fill="#93C5FD" font-weight="800">in</text>
+        <text x="36" y="21" fill="#DBEAFE">LinkedIn</text>
+      </g>
+      <g transform="translate(438 182)">
+        <rect width="138" height="32" rx="9" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.3"/>
+        <text x="14" y="21" fill="#ffffff" font-weight="800">X</text>
+        <text x="32" y="21" fill="#F5F3FF">@HumemaI18190</text>
+      </g>
+      <g transform="translate(586 182)">
+        <rect width="100" height="32" rx="9" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.3"/>
+        <circle cx="16" cy="16" r="5" fill="#ffffff"/>
+        <ellipse cx="27" cy="16" rx="2.6" ry="5" fill="#ffffff"/>
+        <rect x="32" y="11" width="1.6" height="10" rx="0.8" fill="#ffffff"/>
+        <text x="40" y="21" fill="#F5F3FF">Medium</text>
+      </g>
+    </g>
+
+    <!-- ============ RIGHT: status card ============ -->
+    <g class="float">
+      <g filter="url(#shadow)">
+        <rect x="700" y="34" width="436" height="180" rx="16" fill="url(#card)" stroke="url(#border)" stroke-width="1.5"/>
+      </g>
+      <text x="724" y="66" class="mono" font-size="12.5" fill="#A78BFA" letter-spacing="2">STATUS</text>
+      <circle cx="1108" cy="62" r="5" fill="#4ADE80"><animate attributeName="opacity" values="1;.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+      <text x="1096" y="66" text-anchor="end" class="mono" font-size="12" fill="#86EFAC">online</text>
+      <line x1="724" y1="80" x2="1112" y2="80" stroke="#ffffff" stroke-opacity="0.08"/>
+
+      <g class="sans" font-size="15">
+        <rect x="724" y="96" width="4" height="22" rx="2" fill="#EC4899"/>
+        <text x="740" y="112" class="mono" font-size="12.5" fill="#F9A8D4">BUILDING</text>
+        <text x="840" y="112" fill="#F3E8FF">AI agents with OpenAI Agents SDK</text>
+
+        <rect x="724" y="134" width="4" height="22" rx="2" fill="#A855F7"/>
+        <text x="740" y="150" class="mono" font-size="12.5" fill="#D8B4FE">LEARNING</text>
+        <text x="840" y="150" fill="#F3E8FF">MCP servers &amp; AI Agent Factory</text>
+
+        <rect x="724" y="172" width="4" height="22" rx="2" fill="#6366F1"/>
+        <text x="740" y="188" class="mono" font-size="12.5" fill="#C7D2FE">OPEN TO</text>
+        <text x="840" y="188" fill="#F3E8FF">Internships · Freelance · Collabs</text>
+      </g>
+    </g>
+
+    <!-- bottom credit -->
+    <g class="sans" font-size="13.5" fill="#A78BFA">
+      <text x="600" y="240" text-anchor="middle">© 2026 Humema Israr  ·  Built with code &amp; curiosity  ·  Pakistan</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="23.5" fill="none" stroke="url(#border)" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+</svg>
