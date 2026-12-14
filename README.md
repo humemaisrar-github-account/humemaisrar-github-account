@@ -20,7 +20,7 @@
 
 ## About Me
 
-<img align="right" alt="Anime-style girl in a pink hijab" height="360" src="./girl.svg"/>
+<img align="right" alt="Anime-style girl in a pink hijab" height="290" src="./girl.svg"/>
 
 Assalam-o-Alaikum! I'm **Humema Israr**, an **Agentic AI & Full-Stack Developer** from Pakistan.
 I turn ideas into **real, deployed apps**: modern frontends in **Next.js**, backends in **Python & FastAPI**, and **AI agents** that can reason, use tools and stay safe with guardrails.
